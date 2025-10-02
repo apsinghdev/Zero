@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# Zero
+# Zerooo
 
 An Open-Source Gmail Alternative for the Future of Email
 
